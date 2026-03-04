@@ -1,0 +1,4 @@
+10)	El supermercado ara que tiene varios almacenes en el país requiere saber cuáles de sus 
+productos están en oferta, para poder calcular sus ganancias y pérdidas del mes, por el 
+momento no se sabe cuantos productos hay, pero se requiere saber cuántos están en oferta. 
+Cada producto esta categorizado por nombre, precio y oferta  
